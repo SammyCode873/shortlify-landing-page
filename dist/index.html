@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+  <link rel="stylesheet" href="./output.css">
+  <style>
+    /* * {
+      outline: 1px solid red;
+    } */
+  </style>
+</head>
+
+<body>
+  <header class="lg:p-12 flex justify-between md:overflow-x-hidden">
+    <div class="flex">
+      <img src="../images/logo.svg" alt="" class="lg:px-16 px-7 lg:py-0 py-7">
+      <ul class="lg:flex hidden gap-8 -ml-5 mt-1 text-gray-600 font-semibold">
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Resources</a></li>
+      </ul>
+    </div>
+
+    <div class="lg:block hidden mr-28">
+      <button class="mr-8 text-gray-600 font-semibold">Login</button>
+      <button class="text-white bg-cyan-500 p-2 px-6 rounded-full font-semibold"> Sign Up</button>
+    </div>
+    <img src="../images/icon-hamburger.svg" class="lg:hidden block w-8 h-5 mt-8 mr-8" alt="">
+  </header>
+
+  <section class="lg:flex lg:flex-row-reverse">
+    <img src="../images/illustration-working.svg" alt="" class="lg:ml-0 ml-6 lg:w-max w-96 ">
+    <div class="">
+      <p class="lg:text-6xl text-5xl font-bold lg:text-start text-center lg:px-0 text-gray-700 lg:mt-24 mt-12 lg:ml-28">
+        More than just shorter links</p>
+      <p class="text-gray-600 lg:text-start text-center px-20 lg:px-28 lg:-ml-0 lg:mt-3  lg:text-inherit mt-5">Build
+        your brand’s recognition and get detailed insights on how your links are performing.</p>
+      <button class="text-white bg-cyan-500 p-2 px-7 lg:ml-28 ml-32 rounded-full font-semibold lg:mt-4 mt-3"> Get
+        Started</button>
+    </div>
+  </section>
+
+  <section class="lg:flex hidden ml-44  mt-16 gap-10 bg-purple-800 lg:w-[60pc] lg:p-10"
+    style="background-image: url('../images/bg-shorten-desktop.svg'); background-repeat: no-repeat; background-position: left; background-size: cover; background-color: hsl(257, 27%, 26%);">
+    <input type="text" placeholder=" Shorten a link here..."
+      class="lg:w-3/4 bg-white rounded-md placeholder:pl-5 placeholder:text-gray-700">
+    <button class="text-white font-semibold bg-cyan-600 p-3 px-7">Shorten It</button>
+  </section>
+
+  <section class="lg:hidden ml-14 mt-10 w-72 h-32  bg-purple-800  lg:p-10 " style="background-image: url('../images/bg-shorten-mobile.svg'); background-repeat: no-repeat; background-position: right; background-size: cover;  background-color: hsl(257, 27%, 26%);">
+    <input type="text" placeholder=" Shorten a link here..." class="w-60 ml-5 mt-5 h-9 bg-white placeholder:pl-3 rounded-md"><br>
+    <button class="text-white font-bold bg-cyan-500 w-60 p-1 mt-3 rounded-md px-7 ml-5 h-9">Shorten It</button>
+  </section>
+
+  <section class="lg:mt-28">
+    <div>
+      <p class="text-center lg:text-5xl text-3xl font-bold text-gray-700">Advanced Statistics</p>
+      <p class="text-center lg:px-44">Track how your links are performing across the web with our advanced statistics dashboard.</p>
+    </div>
+  </section>
+
+</body>
+
+</html>
